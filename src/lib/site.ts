@@ -5,8 +5,8 @@
  * TODO before launch: every value marked TODO is a placeholder.
  */
 
-/** Orders and bookings arrive here. TODO: the farm's real address. */
-export const EMAIL = 'hola@lavanda.tienda';
+/** Orders and bookings arrive here. */
+export const EMAIL = 'info@lavanda.tienda';
 
 /** WhatsApp number, international format, digits only. TODO: the real number. */
 export const WHATSAPP = '34600000000';
