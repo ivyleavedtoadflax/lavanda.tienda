@@ -5,7 +5,7 @@ import Bag from '../../components/Bag.astro';
 import Day from '../../components/Day.astro';
 import { url } from '../../lib/url';
 import { langPaths, langOf, pathFor } from '../../lib/i18n';
-import { EMAIL, whatsapp, products } from '../../lib/site';
+import { EMAIL, products } from '../../lib/site';
 
 export const getStaticPaths = langPaths;
 const lang = langOf(Astro.params.lang);
@@ -37,8 +37,6 @@ const t = {
     seeBag: 'Ver la lavanda',
     dayH: 'Un día recogiendo lavanda',
     day: 'En plena floración, en la Serranía. Grupos y familias, con reserva. Precio y fechas a consultar.',
-    dayMsg: 'Hola, me interesa un día recogiendo lavanda.',
-    bookWa: 'Reservar por WhatsApp',
     seeDay: 'Ver la experiencia',
     contactH: 'Escríbenos',
     contact: 'Pedidos, reservas o cualquier pregunta. Te contesta el agricultor.',
@@ -65,8 +63,6 @@ const t = {
     seeBag: 'See the lavender',
     dayH: 'A day picking lavender',
     day: 'In full flower, in the Serranía. Groups and families, by booking. Ask us for price and dates.',
-    dayMsg: 'Hello, I am interested in a lavender-picking day.',
-    bookWa: 'Book on WhatsApp',
     seeDay: 'See the experience',
     contactH: 'Write to us',
     contact: 'Orders, bookings or any question. The grower answers.',
@@ -124,8 +120,7 @@ const t = {
       <p>{t.day}</p>
       <Day lang={lang} />
       <div class="actions">
-        <a class="btn btn--solid" href={whatsapp(t.dayMsg)} target="_blank" rel="noopener">{t.bookWa}</a>
-        <a class="btn btn--line" href={p('/experiencias')}>{t.seeDay}</a>
+        <a class="btn btn--solid" href={p('/experiencias')}>{t.seeDay}</a>
       </div>
     </div>
   </section>
@@ -137,8 +132,7 @@ const t = {
         <p class="muted">{t.contact}</p>
       </div>
       <div class="actions contact">
-        <a class="btn btn--solid" href={whatsapp(lang === 'es' ? 'Hola' : 'Hello')} target="_blank" rel="noopener">WhatsApp</a>
-        <a class="btn btn--line" href={`mailto:${EMAIL}`}>{EMAIL}</a>
+        <a class="btn btn--solid" href={`mailto:${EMAIL}`}>{EMAIL}</a>
       </div>
     </div>
   </section>

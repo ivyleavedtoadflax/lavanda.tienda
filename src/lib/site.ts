@@ -8,9 +8,6 @@
 /** Orders and bookings arrive here. */
 export const EMAIL = 'info@lavanda.tienda';
 
-/** WhatsApp number, international format, digits only. TODO: the real number. */
-export const WHATSAPP = '34600000000';
-
 export type Lang = 'es' | 'en';
 type T = Record<Lang, string>;
 
@@ -38,10 +35,6 @@ export const experience = {
   // TODO: price per person, duration, group size, dates.
   price: undefined as string | undefined,
 };
-
-export function whatsapp(text: string): string {
-  return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
-}
 
 export function mailto(subject: string, body = ''): string {
   return `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
