@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Day from '../../components/Day.astro';
 import { langPaths, langOf } from '../../lib/i18n';
-import { experience, whatsapp, mailto } from '../../lib/site';
+import { experience, mailto } from '../../lib/site';
 
 export const getStaticPaths = langPaths;
 const lang = langOf(Astro.params.lang);
@@ -10,7 +10,7 @@ const lang = langOf(Astro.params.lang);
 const t = {
   es: {
     title: 'Un día recogiendo lavanda',
-    description: 'Ven a recoger lavanda en Osset, Andilla, en la Serranía de Valencia. Reserva por WhatsApp o email.',
+    description: 'Ven a recoger lavanda en Osset, Andilla, en la Serranía de Valencia. Reserva por email.',
     h1: 'Un día recogiendo lavanda',
     intro: 'Un día en el campo, entre filas de lavanda en flor, en Osset: una aldea de Andilla en la Serranía, en el interior de Valencia.',
     whenH: 'Cuándo',
@@ -22,12 +22,11 @@ const t = {
     map: 'Ver Osset en el mapa',
     msg: 'Hola, me interesa un día recogiendo lavanda. Fecha: ¿? Personas: ¿?',
     subject: 'Un día recogiendo lavanda',
-    wa: 'Reservar por WhatsApp',
     email: 'Reservar por email',
   },
   en: {
     title: 'A day picking lavender',
-    description: 'Come and pick lavender in Osset, Andilla, in the Serranía of inland Valencia. Book by WhatsApp or email.',
+    description: 'Come and pick lavender in Osset, Andilla, in the Serranía of inland Valencia. Book by email.',
     h1: 'A day picking lavender',
     intro: 'A day out in the fields, among rows of lavender in flower, in Osset: a hamlet of Andilla in la Serranía, inland from Valencia.',
     whenH: 'When',
@@ -39,7 +38,6 @@ const t = {
     map: 'See Osset on the map',
     msg: 'Hello, I am interested in a lavender-picking day. Date: ? People: ?',
     subject: 'A day picking lavender',
-    wa: 'Book on WhatsApp',
     email: 'Book by email',
   },
 }[lang];
@@ -54,8 +52,7 @@ const mapUrl = 'https://www.openstreetmap.org/search?query=Osset%2C%20Andilla%2C
       <p class="lead">{t.intro}</p>
       <Day lang={lang} />
       <div class="actions">
-        <a href={whatsapp(t.msg)} target="_blank" rel="noopener" class="btn btn--solid">{t.wa}</a>
-        <a href={mailto(t.subject, t.msg)} class="btn btn--line">{t.email}</a>
+        <a href={mailto(t.subject, t.msg)} class="btn btn--solid">{t.email}</a>
       </div>
     </div>
   </section>
