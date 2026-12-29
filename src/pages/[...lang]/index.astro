@@ -34,8 +34,6 @@ const t = {
     bagH: 'Flor de lavanda en bolsa',
     bag: 'Flor seca de nuestros campos, cortada y embolsada en la finca. Para cajones, armarios, saquitos o lo que se te ocurra.',
     ask: 'Precio a consultar',
-    orderMsg: 'Hola, quiero pedir flor de lavanda en bolsa.',
-    orderWa: 'Pedir por WhatsApp',
     seeBag: 'Ver la lavanda',
     dayH: 'Un día recogiendo lavanda',
     day: 'En plena floración, en la Serranía. Grupos y familias, con reserva. Precio y fechas a consultar.',
@@ -64,8 +62,6 @@ const t = {
     bagH: 'Lavender flowers in a bag',
     bag: 'Dried flowers from our fields, cut and bagged on the farm. For drawers, wardrobes, sachets or whatever you like.',
     ask: 'Ask for price',
-    orderMsg: 'Hello, I would like to order lavender flowers in a bag.',
-    orderWa: 'Order on WhatsApp',
     seeBag: 'See the lavender',
     dayH: 'A day picking lavender',
     day: 'In full flower, in the Serranía. Groups and families, by booking. Ask us for price and dates.',
@@ -116,8 +112,7 @@ const t = {
         <p>{t.bag}</p>
         <p class="price">{products[0].price ?? t.ask}</p>
         <div class="actions">
-          <a class="btn btn--solid" href={whatsapp(t.orderMsg)} target="_blank" rel="noopener">{t.orderWa}</a>
-          <a class="btn btn--line" href={p('/lavanda')}>{t.seeBag}</a>
+          <a class="btn btn--solid" href={p('/lavanda')}>{t.seeBag}</a>
         </div>
       </div>
     </div>

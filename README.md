@@ -8,7 +8,7 @@ Same build as [mattupson.com](https://github.com/ivyleavedtoadflax/matt-upson-si
 
 - **Contact details, products, prices:** `src/lib/site.ts`. Every `TODO` there is a placeholder to replace before launch.
 - **Page copy:** the `t = { es, en }` block at the top of each page in `src/pages/[...lang]/`. One file builds both languages.
-- **Orders and bookings** have no checkout. Buttons open WhatsApp or email with the message pre-filled.
+- **Orders and bookings** have no checkout. Order buttons open email, booking buttons open WhatsApp or email, with the message pre-filled.
 
 ## Development
 
