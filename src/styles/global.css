@@ -12,6 +12,20 @@
   src: url('/fonts/work-sans.woff2') format('woff2');
 }
 
+/* Printed on the card labels only. */
+@font-face {
+  font-family: 'Dancing Script';
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/dancing-script.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Crimson Pro';
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/crimson-pro.woff2') format('woff2');
+}
+
 /* ── Tokens: limewash ground, lavender, ochre earth, pine ── */
 :root {
   --cal: #f1eff4;          /* limewash, cooled toward lavender */
